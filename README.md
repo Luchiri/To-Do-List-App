@@ -74,7 +74,7 @@ The To-Do List app window will open 🎉
 
 📸 Screenshot
 
-![To-Do App Screenshot](screenshot.png)
+https://github.com/Luchiri/To-Do-List-App/blob/main/Screenshot%202025-10-01%20123746.png?raw=true
 
 📖 Brief Description
 
